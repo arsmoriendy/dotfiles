@@ -1,7 +1,7 @@
-"$schema" = 'https://starship.rs/config-schema.json'
+#:schema https://starship.rs/config-schema.json
 
 format = '''
-[┌\[ $directory \](─\[ $git_branch( $git_status)( $git_state) \])(─\[ $python \])(─\[ $nix_shell \])$fill(\[ $sudo \]─)\[ ($username$hostname )$shell $time $os\](─\[( $status)( $cmd_duration) \])
+[┌\[ $directory \](─\[ $git_branch( $git_status)( $git_state) \])(─\[ $python \])(─\[ $nix_shell \])(-\[ ${custom.sops_file} \])$fill(\[ $sudo \]─)\[ ($username$hostname )$shell $time $os\](─\[( $status)( $cmd_duration) \])
 └\[ ](bold bright-red)
 '''
 
@@ -34,6 +34,13 @@ symbol = " "
 format = '[$symbol$state( \($name\))]($style)'
 style = "bold bright-cyan"
 symbol = "󱄅 "
+
+[custom.sops_file]
+symbol = "󰒃 "
+format = "[$symbol$output]($style)"
+command = 'echo "$SOPS_FILENAMES"'
+when = 'test -n "$SOPS_FILENAMES"'
+shell = "sh"
 
 ##}
 

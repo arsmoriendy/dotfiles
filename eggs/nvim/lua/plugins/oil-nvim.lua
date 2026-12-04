@@ -46,6 +46,8 @@ return {
     end
 
     oil.setup({
+      -- disable on diff mode
+      default_file_explorer = not vim.opt.diff:get(),
       keymaps = {
         ["q"] = "actions.close",
         ["<C-s>"] = false,

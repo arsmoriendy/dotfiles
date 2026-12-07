@@ -100,6 +100,15 @@ local function config()
         },
       },
     },
+    tsgo = {
+      settings = {
+        typescript = {
+          preferences = {
+            importModuleSpecifier = "non-relative",
+          },
+        },
+      },
+    },
     gopls = {
       settings = {
         gopls = {

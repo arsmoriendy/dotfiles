@@ -4,21 +4,19 @@ local lib = require("lib")
 local bind = lib.bind
 
 local ft_by_formatters = {
-  prettierd = {
-    "php", -- @prettier/plugin-php
-    "blade", -- @shufo/prettier-plugin-blade
+  oxfmt = {
     "html",
     "javascript",
     "javascriptreact",
     "typescript",
     "typescriptreact",
-    "astro",
     "css",
     "scss",
     "sass",
     "markdown",
     "json",
     "jsonc",
+    "json5",
     "yaml",
     "graphql",
   },

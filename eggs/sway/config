@@ -44,9 +44,6 @@ exec "swaync"
 # quickshell
 exec quickshell
 
-# batsignal
-exec "batsignal -W 'Low battery' -C 'Critical battery' -b"
-
 # Focus options {
   focus_wrapping workspace
   focus_follows_mouse no

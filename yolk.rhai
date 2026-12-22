@@ -80,6 +80,7 @@ export let eggs = #{
       "Windows" => "~/AppData/Roaming/alacritty",
       _ => "~/.config/alacritty",
     },
+    crush: "~/.config/crush",
     quickshell: "~/.config/quickshell",
     gtk3: "~/.config/gtk-3.0",
     gtk4: "~/.config/gtk-4.0",

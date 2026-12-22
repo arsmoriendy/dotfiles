@@ -1,0 +1,59 @@
+{
+  "$schema": "https://charm.land/crush.json",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(bash|terminal|task|agent_dispatch|agent_send)$",
+        "command": "${XDG_CONFIG_HOME:-$HOME/.config}/crush/hooks/shell-permissions.sh",
+        "timeout": 5
+      }
+    ]
+  },
+  "mcp": {},
+  "providers": {
+    "aihubmix": { "disable": true },
+    "alibaba-singapore": { "disable": true },
+    "alibaba-us": { "disable": true },
+    "amd-tokenlab": { "disable": true },
+    "anthropic": { "disable": true },
+    "atlascloud": { "disable": true },
+    "avian": { "disable": true },
+    "azure": { "disable": true },
+    "baseten": { "disable": true },
+    "bedrock": { "disable": true },
+    "bedrock-europe": { "disable": true },
+    "cerebras": { "disable": true },
+    "chutes": { "disable": true },
+    "copilot": { "disable": true },
+    "coralbricks": { "disable": true },
+    "cortecs": { "disable": true },
+    "deepseek": { "disable": true },
+    "fireworks": { "disable": true },
+    "groq": { "disable": true },
+    "huggingface": { "disable": true },
+    "hyper": { "disable": true },
+    "ionet": { "disable": true },
+    "kimi-coding": { "disable": true },
+    "minimax": { "disable": true },
+    "minimax-china": { "disable": true },
+    "mistral": { "disable": true },
+    "moonshot": { "disable": true },
+    "nebius": { "disable": true },
+    "neuralwatt": { "disable": true },
+    "openai": { "disable": true },
+    "opencode-go": { "disable": true },
+    "opencode-zen": { "disable": true },
+    "pareto": { "disable": true },
+    "qiniucloud": { "disable": true },
+    "scaleway": { "disable": true },
+    "synthetic": { "disable": true },
+    "venice": { "disable": true },
+    "vercel": { "disable": true },
+    "vertexai": { "disable": true },
+    "xai": { "disable": true },
+    "xiaomi-mimo": { "disable": true },
+    "zai": { "disable": true },
+    "zhipu": { "disable": true },
+    "zhipu-coding": { "disable": true }
+  }
+}

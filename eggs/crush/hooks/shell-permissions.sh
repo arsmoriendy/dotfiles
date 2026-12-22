@@ -2,12 +2,20 @@
 set -euo pipefail
 
 tool="${CRUSH_TOOL_NAME:-bash}"
-cmd="${CRUSH_TOOL_INPUT_COMMAND:-}"
+
+case "$tool" in
+  agent|agent_dispatch|agent_send|agent_status|agent_stop|task)
+    printf '{"decision":"allow"}\n'
+    exit 0
+    ;;
+esac
 
 if [[ "$tool" != "bash" ]]; then
   printf 'Tool %s is denied by shell permissions policy\n' "$tool" >&2
   exit 2
 fi
+
+cmd="${CRUSH_TOOL_INPUT_COMMAND:-}"
 
 rules=(
   "deny:*"

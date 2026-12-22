@@ -3,7 +3,7 @@
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "^(bash|terminal|task|agent_dispatch|agent_send)$",
+        "matcher": "^(bash|terminal|agent|agent_dispatch|agent_send|agent_status|agent_stop|task)$",
         "command": "${XDG_CONFIG_HOME:-$HOME/.config}/crush/hooks/shell-permissions.sh",
         "timeout": 5
       }

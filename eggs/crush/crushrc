@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+
+hook add PreToolUse \
+  --matcher '^(bash|terminal|agent|agent_dispatch|agent_send|agent_status|agent_stop|task)$' \
+  --command '${XDG_CONFIG_HOME:-$HOME/.config}/crush/hooks/shell-permissions.sh' \
+  --timeout 5
+
+for id in \
+  aihubmix alibaba-singapore alibaba-us amd-tokenlab anthropic atlascloud avian \
+  azure baseten bedrock bedrock-europe cerebras chutes copilot coralbricks \
+  cortecs deepseek fireworks groq huggingface hyper ionet kimi-coding minimax \
+  minimax-china mistral moonshot nebius neuralwatt openai opencode-go opencode-zen \
+  pareto qiniucloud scaleway synthetic venice vercel vertexai xai xiaomi-mimo zai \
+  zhipu zhipu-coding; do
+  provider add "$id" --disable true
+done

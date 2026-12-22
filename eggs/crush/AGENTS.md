@@ -4,6 +4,6 @@ This directory is a Crush configuration directory, not a source code repository.
 
 ## Configuration format (important)
 
-- Use `crush.json` for all Crush configuration. Do **not** create or edit `crushrc` or any Bash/shell-format config.
-- If both `crushrc` and `crush.json` exist, Crush merges them and `crushrc` wins on conflicts, so never introduce a `crushrc`.
-- `hooks/shell-permissions.sh` is a hook executable referenced by `crush.json`; it is runtime hook code, not a shell-format config file. Keep hook configuration itself in `crush.json`.
+- Use `crushrc` for all Crush configuration. Do **not** create or edit `crush.json`.
+- `crushrc` is a Bash script that builds config with Crush builtins (`provider`, `hook`, `option`, etc.).
+- `hooks/shell-permissions.sh` is a hook executable referenced by `crushrc`; it is runtime hook code, not a shell-format config file. Keep hook configuration itself in `crushrc`.
